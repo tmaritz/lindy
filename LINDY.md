@@ -2,53 +2,54 @@
 
 Trending GitHub repos, re-sorted by how likely they are to still be maintained in a few years. See the README for how the score works.
 
-_Updated 2026-12-07 18:26 UTC. 39 repos._
+_Updated 2026-12-08 17:42 UTC. 41 repos._
 
 | # | Repo | Score | Stars | Age | Act. mo | Contrib | Sources | Notes |
 |--:|------|------:|------:|----:|:------:|--------:|---------|-------|
-| 1 | [thesysdev/openui](https://github.com/thesysdev/openui) | **83.0** | 20,354 | 2y | 12 | 63 | gh:daily, gh:weekly | 2y+ old; commits almost every month; 63+ contributors; tagged releases |
-| 2 | [FreeCAD/FreeCAD](https://github.com/FreeCAD/FreeCAD) | **83.0** | 36,275 | 14y | 12 | 1120 | hn | 2y+ old; commits almost every month; 1120+ contributors; tagged releases |
-| 3 | [eslint/eslint](https://github.com/eslint/eslint) | **83.0** | 27,699 | 13y | 12 | 1263 | hn | 2y+ old; commits almost every month; 1263+ contributors; tagged releases |
-| 4 | [tinygo-org/tinygo](https://github.com/tinygo-org/tinygo) | **83.0** | 18,195 | 8y | 12 | 297 | hn | 2y+ old; commits almost every month; 297+ contributors; tagged releases |
-| 5 | [glushchenko/fsnotes](https://github.com/glushchenko/fsnotes) | **83.0** | 7,630 | 9y | 12 | 60 | hn | 2y+ old; commits almost every month; 60+ contributors; tagged releases |
-| 6 | [openssl/openssl](https://github.com/openssl/openssl) | **83.0** | 31,656 | 13y | 12 | 1634 | hn | 2y+ old; commits almost every month; 1634+ contributors; tagged releases |
-| 7 | [microsoft/onnxruntime](https://github.com/microsoft/onnxruntime) | **83.0** | 12 | 8y | 12 | 1054 | hn | 2y+ old; commits almost every month; 1054+ contributors; tagged releases |
-| 8 | [jquery/jquery](https://github.com/jquery/jquery) | **83.0** | 60,170 | 17y | 12 | 349 | hn | 2y+ old; commits almost every month; 349+ contributors; tagged releases |
-| 9 | [ggml-org/ggml](https://github.com/ggml-org/ggml) | **83.0** | 16,405 | 4y | 12 | 969 | hn | 2y+ old; commits almost every month; 969+ contributors; tagged releases |
-| 10 | [rust-lang/rust](https://github.com/rust-lang/rust) | **83.0** | 122,519 | 16y | 12 | 9109 | hn | 2y+ old; commits almost every month; 9109+ contributors; tagged releases |
-| 11 | [chocoford/ExcalidrawZ](https://github.com/chocoford/ExcalidrawZ) | **81.0** | 2,035 | 3y | 12 | 9 | hn | 2y+ old; commits almost every month; tagged releases |
-| 12 | [memtest86plus/memtest86plus](https://github.com/memtest86plus/memtest86plus) | **78.0** | 1,935 | 4y | 10 | 24 | hn | 2y+ old; commits almost every month; 24+ contributors; tagged releases |
-| 13 | [openssh/openssh-portable](https://github.com/openssh/openssh-portable) | **75.0** | 4,210 | 12y | 12 | 173 | hn | 2y+ old; commits almost every month; 173+ contributors |
-| 14 | [google-research/google-research](https://github.com/google-research/google-research) | **75.0** | 39,676 | 8y | 12 | 900 | hn | 2y+ old; commits almost every month; 900+ contributors |
-| 15 | [openjdk/jdk](https://github.com/openjdk/jdk) | **75.0** | 23,612 | 8y | 12 | 2208 | hn | 2y+ old; commits almost every month; 2208+ contributors |
-| 16 | [eisenzopf/rvoip](https://github.com/eisenzopf/rvoip) | **71.6** | 642 | 1y | 9 | 10 | hn | 10+ contributors; tagged releases |
-| 17 | [onlook-dev/onlook](https://github.com/onlook-dev/onlook) | **68.0** | 28,213 | 2y | 6 | 110 | hn | 2y+ old; 110+ contributors; tagged releases |
-| 18 | [diggerhq/opencomputer](https://github.com/diggerhq/opencomputer) | **67.9** | 2,030 | 12mo | 11 | 28 | hn | commits almost every month; 28+ contributors; tagged releases |
-| 19 | [dwmkerr/hacker-laws](https://github.com/dwmkerr/hacker-laws) | **65.5** | 27,932 | 8y | 5 | 109 | hn | 2y+ old; 109+ contributors; tagged releases |
-| 20 | [Vinay-Umrethe/heretic](https://github.com/Vinay-Umrethe/heretic) | **63.0** | 875 | 1y | 12 | 44 | hn | commits almost every month; 44+ contributors |
-| 21 | [intel/intel-one-mono](https://github.com/intel/intel-one-mono) | **54.5** | 11,528 | 3y | 3 | 9 | hn | 2y+ old; sporadic commits; tagged releases; no push in 33d |
-| 22 | [google-antigravity/antigravity-cli](https://github.com/google-antigravity/antigravity-cli) | **49.1** | 3,542 | 6mo | 8 | 7 | hn | tagged releases |
-| 23 | [RiccardoSottini/AffrescoUI](https://github.com/RiccardoSottini/AffrescoUI) | **46.5** | 186 | 9y | 3 | 3 | hn | 2y+ old; sporadic commits; tagged releases |
-| 24 | [giovantenne/nixorium](https://github.com/giovantenne/nixorium) | **41.5** | 273 | 10mo | 6 | 4 | hn | tagged releases |
-| 25 | [convex/convex-backend-skill](https://github.com/convex/convex-backend-skill) | **39.0** | 15 | 6mo | 8 | 6 | hn |  |
-| 26 | [Parcha-ai/agentrun](https://github.com/Parcha-ai/agentrun) | **38.1** | 1,377 | 2mo | 3 | 12 | hn | only weeks old; sporadic commits; 12+ contributors; tagged releases |
-| 27 | [anthropics/formal-math](https://github.com/anthropics/formal-math) | **36.7** | 2,211 | 4mo | 5 | 10 | gh:weekly, hn | 10+ contributors |
-| 28 | [ZigaoWang/zigzag](https://github.com/ZigaoWang/zigzag) | **34.5** | 417 | 1mo | 2 | 18 | hn | only weeks old; sporadic commits; 18+ contributors; tagged releases |
-| 29 | [simpsoka/zigzag](https://github.com/simpsoka/zigzag) | **34.3** | 1,392 | 1mo | 2 | 10 | hn | only weeks old; sporadic commits; 10+ contributors; tagged releases |
-| 30 | [jesdga95/basalt](https://github.com/jesdga95/basalt) | **33.7** | 3,925 | 2mo | 3 | 349 | gh:daily, gh:weekly | only weeks old; sporadic commits; 349+ contributors; tagged releases; star spike (~64/day) |
-| 31 | [ShinMegamiBoson/lookatmyquant](https://github.com/ShinMegamiBoson/lookatmyquant) | **30.3** | 810 | 1mo | 2 | 8 | hn | only weeks old; sporadic commits; tagged releases |
-| 32 | [laravel/go](https://github.com/laravel/go) | **29.9** | 1,798 | 27d | 2 | 8 | hn | only weeks old; sporadic commits; tagged releases |
-| 33 | [zed-industries/gpui](https://github.com/zed-industries/gpui) | **29.5** | 2,979 | 4y | 1 | 1 | hn | 2y+ old; sporadic commits; 1-2 contributors |
-| 34 | [mikuta0407/win4wine](https://github.com/mikuta0407/win4wine) | **29.5** | 652 | 1mo | 3 | 6 | hn | only weeks old; sporadic commits; tagged releases |
-| 35 | [weavon/weavon](https://github.com/weavon/weavon) | **23.4** | 861 | 27d | 1 | 6 | hn | only weeks old; sporadic commits; tagged releases |
-| 36 | [sous-labs/songe](https://github.com/sous-labs/songe) | **23.1** | 1,286 | 17d | 1 | 15 | hn | only weeks old; sporadic commits; 15+ contributors |
-| 37 | [welcome-to-the-sunny-side/misa77](https://github.com/welcome-to-the-sunny-side/misa77) | **22.9** | 506 | 5mo | 3 | 1 | hn | sporadic commits; 1-2 contributors; tagged releases |
-| 38 | [lonewolf-im/lonewolf](https://github.com/lonewolf-im/lonewolf) | **22.3** | 129 | 2mo | 3 | 2 | hn | only weeks old; sporadic commits; 1-2 contributors; tagged releases |
-| 39 | [samcorcos/legatum](https://github.com/samcorcos/legatum) | **21.0** | 272 | 15d | 1 | 9 | hn | only weeks old; sporadic commits |
+| 1 | [FreeCAD/FreeCAD](https://github.com/FreeCAD/FreeCAD) | **83.0** | 36,326 | 14y | 12 | 1120 | hn | 2y+ old; commits almost every month; 1120+ contributors; tagged releases |
+| 2 | [eslint/eslint](https://github.com/eslint/eslint) | **83.0** | 27,709 | 13y | 12 | 1265 | hn | 2y+ old; commits almost every month; 1265+ contributors; tagged releases |
+| 3 | [tinygo-org/tinygo](https://github.com/tinygo-org/tinygo) | **83.0** | 18,200 | 8y | 12 | 300 | hn | 2y+ old; commits almost every month; 300+ contributors; tagged releases |
+| 4 | [glushchenko/fsnotes](https://github.com/glushchenko/fsnotes) | **83.0** | 7,632 | 9y | 12 | 60 | hn | 2y+ old; commits almost every month; 60+ contributors; tagged releases |
+| 5 | [openssl/openssl](https://github.com/openssl/openssl) | **83.0** | 31,667 | 13y | 12 | 1634 | hn | 2y+ old; commits almost every month; 1634+ contributors; tagged releases |
+| 6 | [microsoft/onnxruntime](https://github.com/microsoft/onnxruntime) | **83.0** | 56 | 8y | 12 | 1054 | hn | 2y+ old; commits almost every month; 1054+ contributors; tagged releases |
+| 7 | [jquery/jquery](https://github.com/jquery/jquery) | **83.0** | 60,172 | 17y | 12 | 349 | hn | 2y+ old; commits almost every month; 349+ contributors; tagged releases |
+| 8 | [ggml-org/ggml](https://github.com/ggml-org/ggml) | **83.0** | 16,423 | 4y | 12 | 969 | hn | 2y+ old; commits almost every month; 969+ contributors; tagged releases |
+| 9 | [rust-lang/rust](https://github.com/rust-lang/rust) | **83.0** | 122,560 | 16y | 12 | 9113 | hn | 2y+ old; commits almost every month; 9113+ contributors; tagged releases |
+| 10 | [chocoford/ExcalidrawZ](https://github.com/chocoford/ExcalidrawZ) | **81.0** | 2,035 | 3y | 12 | 9 | hn | 2y+ old; commits almost every month; tagged releases |
+| 11 | [memtest86plus/memtest86plus](https://github.com/memtest86plus/memtest86plus) | **78.0** | 1,937 | 4y | 10 | 24 | hn | 2y+ old; commits almost every month; 24+ contributors; tagged releases |
+| 12 | [openssh/openssh-portable](https://github.com/openssh/openssh-portable) | **75.0** | 4,218 | 12y | 12 | 173 | hn | 2y+ old; commits almost every month; 173+ contributors |
+| 13 | [google-research/google-research](https://github.com/google-research/google-research) | **75.0** | 39,682 | 8y | 12 | 900 | hn | 2y+ old; commits almost every month; 900+ contributors |
+| 14 | [openjdk/jdk](https://github.com/openjdk/jdk) | **75.0** | 23,616 | 8y | 12 | 2208 | hn | 2y+ old; commits almost every month; 2208+ contributors |
+| 15 | [eisenzopf/rvoip](https://github.com/eisenzopf/rvoip) | **71.6** | 643 | 1y | 9 | 10 | hn | 10+ contributors; tagged releases |
+| 16 | [onlook-dev/onlook](https://github.com/onlook-dev/onlook) | **68.0** | 28,229 | 2y | 6 | 110 | hn | 2y+ old; 110+ contributors; tagged releases |
+| 17 | [diggerhq/opencomputer](https://github.com/diggerhq/opencomputer) | **67.9** | 2,037 | 12mo | 11 | 28 | hn | commits almost every month; 28+ contributors; tagged releases |
+| 18 | [dwmkerr/hacker-laws](https://github.com/dwmkerr/hacker-laws) | **65.5** | 27,945 | 8y | 5 | 109 | hn | 2y+ old; 109+ contributors; tagged releases |
+| 19 | [Vinay-Umrethe/heretic](https://github.com/Vinay-Umrethe/heretic) | **63.0** | 909 | 1y | 12 | 44 | hn | commits almost every month; 44+ contributors |
+| 20 | [intel/intel-one-mono](https://github.com/intel/intel-one-mono) | **54.5** | 11,536 | 3y | 3 | 9 | hn | 2y+ old; sporadic commits; tagged releases; no push in 33d |
+| 21 | [google-antigravity/antigravity-cli](https://github.com/google-antigravity/antigravity-cli) | **49.2** | 3,563 | 6mo | 8 | 7 | hn | tagged releases |
+| 22 | [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude) | **49.1** | 12,800 | 5mo | 6 | 19 | gh:daily, gh:weekly | 19+ contributors; tagged releases |
+| 23 | [RiccardoSottini/AffrescoUI](https://github.com/RiccardoSottini/AffrescoUI) | **46.5** | 187 | 9y | 3 | 3 | hn | 2y+ old; sporadic commits; tagged releases |
+| 24 | [andrewyng/openworker](https://github.com/andrewyng/openworker) | **45.3** | 22,084 | 4mo | 5 | 77 | gh:daily, gh:weekly | 77+ contributors; tagged releases |
+| 25 | [giovantenne/nixorium](https://github.com/giovantenne/nixorium) | **41.6** | 276 | 10mo | 6 | 4 | hn | tagged releases |
+| 26 | [convex/convex-backend-skill](https://github.com/convex/convex-backend-skill) | **39.1** | 15 | 6mo | 8 | 6 | hn |  |
+| 27 | [Parcha-ai/agentrun](https://github.com/Parcha-ai/agentrun) | **38.1** | 1,380 | 2mo | 3 | 12 | hn | only weeks old; sporadic commits; 12+ contributors; tagged releases |
+| 28 | [anthropics/formal-math](https://github.com/anthropics/formal-math) | **36.7** | 2,296 | 4mo | 5 | 10 | gh:weekly, hn | 10+ contributors |
+| 29 | [ZigaoWang/zigzag](https://github.com/ZigaoWang/zigzag) | **34.5** | 421 | 1mo | 2 | 18 | hn | only weeks old; sporadic commits; 18+ contributors; tagged releases |
+| 30 | [simpsoka/zigzag](https://github.com/simpsoka/zigzag) | **34.3** | 1,407 | 1mo | 2 | 10 | hn | only weeks old; sporadic commits; 10+ contributors; tagged releases |
+| 31 | [jesdga95/basalt](https://github.com/jesdga95/basalt) | **33.3** | 4,496 | 2mo | 3 | 384 | gh:daily, gh:weekly | only weeks old; sporadic commits; 384+ contributors; tagged releases; star spike (~73/day) |
+| 32 | [ShinMegamiBoson/lookatmyquant](https://github.com/ShinMegamiBoson/lookatmyquant) | **30.3** | 814 | 1mo | 2 | 8 | hn | only weeks old; sporadic commits; tagged releases |
+| 33 | [laravel/go](https://github.com/laravel/go) | **30.0** | 1,879 | 28d | 2 | 8 | hn | only weeks old; sporadic commits; tagged releases |
+| 34 | [zed-industries/gpui](https://github.com/zed-industries/gpui) | **29.5** | 3,000 | 4y | 1 | 1 | hn | 2y+ old; sporadic commits; 1-2 contributors |
+| 35 | [mikuta0407/win4wine](https://github.com/mikuta0407/win4wine) | **29.5** | 662 | 1mo | 3 | 6 | hn | only weeks old; sporadic commits; tagged releases |
+| 36 | [weavon/weavon](https://github.com/weavon/weavon) | **23.5** | 926 | 28d | 1 | 6 | hn | only weeks old; sporadic commits; tagged releases |
+| 37 | [sous-labs/songe](https://github.com/sous-labs/songe) | **23.1** | 1,293 | 18d | 1 | 15 | hn | only weeks old; sporadic commits; 15+ contributors |
+| 38 | [welcome-to-the-sunny-side/misa77](https://github.com/welcome-to-the-sunny-side/misa77) | **22.9** | 512 | 5mo | 3 | 1 | hn | sporadic commits; 1-2 contributors; tagged releases |
+| 39 | [lonewolf-im/lonewolf](https://github.com/lonewolf-im/lonewolf) | **22.3** | 130 | 2mo | 3 | 2 | hn | only weeks old; sporadic commits; 1-2 contributors; tagged releases |
+| 40 | [samcorcos/legatum](https://github.com/samcorcos/legatum) | **21.0** | 272 | 16d | 1 | 9 | hn | only weeks old; sporadic commits |
+| 41 | [sebaandrada-cell/PcapAnalyzer](https://github.com/sebaandrada-cell/PcapAnalyzer) | **20.6** | 261 | 1mo | 2 | 3 | hn | only weeks old; sporadic commits; tagged releases |
 
 ## Descriptions
 
-- **[thesysdev/openui](https://github.com/thesysdev/openui)** (TypeScript): The Open Standard for Generative UI
 - **[FreeCAD/FreeCAD](https://github.com/FreeCAD/FreeCAD)** (C++): Official source code of FreeCAD, a free and opensource multiplatform 3D parametric modeler.
 - **[eslint/eslint](https://github.com/eslint/eslint)** (JavaScript): Find and fix problems in your JavaScript code.
 - **[tinygo-org/tinygo](https://github.com/tinygo-org/tinygo)** (Go): Go compiler for small places. Microcontrollers, WebAssembly (WASM/WASI), and command-line tools. Based on LLVM.
@@ -70,7 +71,9 @@ _Updated 2026-12-07 18:26 UTC. 39 repos._
 - **[Vinay-Umrethe/heretic](https://github.com/Vinay-Umrethe/heretic)** (Python): Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more
 - **[intel/intel-one-mono](https://github.com/intel/intel-one-mono)** (n/a): Intel One Mono font repository
 - **[google-antigravity/antigravity-cli](https://github.com/google-antigravity/antigravity-cli)** (n/a): Antigravity CLI brings the reasoning, execution, and orchestration capabilities of Antigravity agent harness directly into your terminal.
+- **[magnitudedev/magnitude](https://github.com/magnitudedev/magnitude)** (Rust): Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.
 - **[RiccardoSottini/AffrescoUI](https://github.com/RiccardoSottini/AffrescoUI)** (C++): Any application, written in one format and rendered natively. Its users reshape it live, just by asking an AI.
+- **[andrewyng/openworker](https://github.com/andrewyng/openworker)** (Python): _no description_
 - **[giovantenne/nixorium](https://github.com/giovantenne/nixorium)** (Go): Manages a multi-PC NixOS lab, optimized for network installation (Netboot) with no internet access and a master PC acting as the local controller.
 - **[convex/convex-backend-skill](https://github.com/convex/convex-backend-skill)** (JavaScript): Convex backend skill for building reactive, type-safe, production-grade backends
 - **[Parcha-ai/agentrun](https://github.com/Parcha-ai/agentrun)** (JavaScript): AgentRun is an open-source agent operating system that supercharges your agents. It adds self-improvement, durable execution and a control plane on top of your choice of agent harness, compute and models. Your agents become smarter, more fault-tolerant, and use fewer tokens with every run.
@@ -87,3 +90,4 @@ _Updated 2026-12-07 18:26 UTC. 39 repos._
 - **[welcome-to-the-sunny-side/misa77](https://github.com/welcome-to-the-sunny-side/misa77)** (C++): A compression library that ruthlessly prioritises decode throughput. misa77 offers much faster decompression than LZ4 and zstd at equivalent ratios.
 - **[lonewolf-im/lonewolf](https://github.com/lonewolf-im/lonewolf)** (Rust): XMPP with teeth 🐺
 - **[samcorcos/legatum](https://github.com/samcorcos/legatum)** (Rust): _no description_
+- **[sebaandrada-cell/PcapAnalyzer](https://github.com/sebaandrada-cell/PcapAnalyzer)** (Python): Free, self-hosted pcap analyzer with 27 problem detectors and AI investigation
